@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default application theme (Material 3 Expressive with Dynamic Colors) -->
+    <style name="Theme.SoundAssistant" parent="Theme.SoundAssistant.Expressive" />
+
+    <!-- ArchiveTune-inspired Material 3 Expressive Theme:
+         Dynamic Color (Monet) preserved, Plus Jakarta Sans expressive typography,
+         lush shapes, and M3 Expressive motion tokens -->
+    <style name="Theme.SoundAssistant.Expressive" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <!-- Classic Material 3 Theme (toggleable in Settings) -->
+    <style name="Theme.SoundAssistant.Classic" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar" />
+
+    <!-- Monospace audio telemetry readout style -->
+    <style name="TextAppearance.SoundAssistant.Mono" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Pill shape overlay for expressive buttons & icon containers -->
+    <style name="ShapeAppearance.SoundAssistant.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.SoundAssistant.Squircle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

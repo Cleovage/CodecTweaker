@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity & Accessibility -->
+    <string name="app_name">音质助手</string>
+    <string name="accessibility_desc">检测到你选择的蓝牙耳机重连后，自动恢复所选编码器与播放质量（默认 LHDC 900kbps）。需要配合 Shizuku 使用。</string>
+
+    <!-- Common -->
+    <string name="btn_ok">确定</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_remove">移除</string>
+    <string name="btn_copy_log">复制日志</string>
+    <string name="btn_clear_log">清空</string>
+    <string name="state_on">开启</string>
+    <string name="state_off">关闭</string>
+    <string name="state_enabled">已启用</string>
+    <string name="state_disabled">未启用</string>
+    <string name="state_running">运行中</string>
+    <string name="state_not_running">未运行</string>
+    <string name="state_granted">已授权</string>
+    <string name="state_not_granted">未授权</string>
+    <string name="toast_log_empty">日志为空</string>
+    <string name="toast_log_copied">日志已复制</string>
+    <string name="toast_bt_unsupported">设备不支持蓝牙</string>
+    <string name="toast_bt_turn_on">请先打开蓝牙</string>
+    <string name="toast_bt_perm_required">需要蓝牙权限，请允许后重试</string>
+
+    <!-- Main screen -->
+    <string name="main_subtitle">连接耳机后自动恢复高音质编码器</string>
+    <string name="section_my_earbuds">我的耳机</string>
+    <string name="section_my_earbuds_hint">点击记忆的耳机可切换到它的预设方案</string>
+    <string name="btn_scan_select">扫描选择</string>
+    <string name="btn_manual_entry">手动输入</string>
+    <string name="btn_remember_connected">记忆已连接设备（列表选择）</string>
+    <string name="section_auto_switch">自动切换方案</string>
+    <string name="switch_auto_connect">连接后自动切换</string>
+    <string name="status_auto_fix_checking">自动修复状态：检查中…</string>
+    <string name="status_auto_fix_format">自动修复：%1$s\n%2$s</string>
+    <string name="hint_codec">协议</string>
+    <string name="hint_quality">播放质量</string>
+    <string name="quality_none_available">无可选播放音质</string>
+    <string name="section_live_status">实时状态</string>
+    <string name="live_earbuds_checking">耳机：查询中…</string>
+    <string name="live_earbuds_format">耳机：%1$s（%2$s）</string>
+    <string name="live_codec_empty">编码器：—</string>
+    <string name="live_codec_format">编码器：%1$s</string>
+    <string name="live_bitrate_empty">码率：—</string>
+    <string name="live_bitrate_format">码率：%1$s</string>
+    <string name="live_selectable_empty">可选：—</string>
+    <string name="live_selectable_format">可选：%1$s</string>
+    <string name="btn_settings_and_tools">设置与高级功能</string>
+
+    <!-- Main screen toasts & dialogs -->
+    <string name="toast_auto_enabled">自动切换已开启</string>
+    <string name="toast_auto_disabled">自动切换已关闭</string>
+    <string name="toast_codec_selected">协议：%1$s</string>
+    <string name="unnamed_device">未命名设备</string>
+    <string name="active_preset_suffix">（当前预设）</string>
+    <string name="remembered_at_format">%1$s · 记忆于 %2$s</string>
+    <string name="cd_remove_remembered">移除记忆设备</string>
+    <string name="empty_remembered_devices">还没有记忆的设备：任意耳机连接一次后会自动出现在这里</string>
+    <string name="toast_switched_global_profile">已取消选择，使用全局方案</string>
+    <string name="toast_switched_device_preset">已切换到该耳机的预设</string>
+    <string name="dialog_remove_title">移除记忆设备</string>
+    <string name="dialog_remove_message">确定从记忆里移除 %1$s 吗？</string>
+    <string name="toast_removed">已移除 %1$s</string>
+    <string name="toast_no_devices_to_remember">没有可记忆的设备</string>
+    <string name="dialog_paired_devices_fallback">已配对设备（未能读取连接状态，请确认后选择）</string>
+    <string name="dialog_connected_devices">已连接的蓝牙设备</string>
+    <string name="toast_remembered">已记忆：%1$s</string>
+    <string name="toast_bt_perm_granted">蓝牙权限已授予，可以重新扫描</string>
+    <string name="toast_bt_perm_denied">蓝牙权限被拒绝</string>
+    <string name="toast_no_bt_connect_perm">没有蓝牙连接权限</string>
+    <string name="toast_no_bt_scan_perm">没有蓝牙扫描权限</string>
+    <string name="dialog_pick_earbuds_scanning">选择耳机（正在扫描…）</string>
+    <string name="dialog_manual_entry_title">手动添加设备到记忆</string>
+    <string name="dialog_manual_entry_message">默认任意设备都会自动修复；手动添加只是为了在列表里记住它。</string>
+    <string name="hint_manual_mac">蓝牙地址，例如 FC:C3:3A:00:03:AC</string>
+    <string name="toast_invalid_mac_example">地址格式不对，示例：FC:C3:3A:00:03:AC</string>
+    <string name="toast_device_unrecognized">地址格式对，但系统无法识别该设备</string>
+
+    <!-- Codec & Quality display labels -->
+    <string name="codec_system_default">使用系统选择（默认）</string>
+    <string name="codec_aptx">Qualcomm® aptX™ 音频</string>
+    <string name="codec_aptx_hd">Qualcomm® aptX™ HD 音频</string>
+    <string name="codec_aptx_adaptive">Qualcomm® aptX™ Adaptive 音频</string>
+    <string name="codec_aptx_tws">Qualcomm® aptX™ TWS+ 音频</string>
+    <string name="codec_optional_enable">启用可选编解码器</string>
+    <string name="codec_optional_disable">停用可选编解码器</string>
+    <string name="codec_custom">自定义（手动填写）</string>
+    <string name="quality_lhdc_256">偏重低延迟（256kbps）</string>
+    <string name="quality_lhdc_400">偏重连接质量（400kbps）</string>
+    <string name="quality_lhdc_500">兼顾音频和连接质量（500/560kbps）</string>
+    <string name="quality_lhdc_900">偏重音频质量（900kbps）</string>
+    <string name="quality_adaptive">尽可能提供更佳音质（自适应比特率）</string>
+    <string name="quality_ldac_990">偏重音频质量（990kbps/909kbps）</string>
+    <string name="quality_ldac_660">兼顾音频和连接质量（660kbps/606kbps）</string>
+    <string name="quality_ldac_330">偏重连接质量（330kbps/303kbps）</string>
+
+    <!-- System Settings matching strings (used by UI fallback in device locale) -->
+    <string name="sys_search_settings">搜索系统设置项</string>
+    <string name="sys_codec_row">蓝牙音频编解码器</string>
+    <string name="sys_quality_row_format">蓝牙音频 %1$s 编解码器：播放质量</string>
+    <string name="sys_lhdc_result_text">蓝牙音频 LHDC 编解码器：播放质量</string>
+
+    <!-- Settings & Advanced screen -->
+    <string name="tools_title">设置与高级功能</string>
+    <string name="tools_subtitle">以下均为可选能力；日常自动修复不依赖这里的任何开关</string>
+    <string name="settings_language_title">语言 / Language</string>
+    <string name="settings_language_subtitle">切换应用显示语言（首次打开时自动跟随设备语言）</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+    <string name="toast_lang_switched">已切换为中文</string>
+    <string name="section_ui_fallback">无障碍 UI 兜底流程</string>
+    <string name="ui_fallback_desc">默认关闭。仅当 API 修复失败时才需要开启本流程，通过自动点击系统设置页切换编码器。</string>
+    <string name="switch_ui_flow">启用无障碍 UI 兜底</string>
+    <string name="status_a11y_checking">无障碍服务：检查中…</string>
+    <string name="status_shizuku_checking">Shizuku：检查中…</string>
+    <string name="status_a11y_format">无障碍服务：%1$s</string>
+    <string name="status_shizuku_format">Shizuku：%1$s，授权：%2$s</string>
+    <string name="status_shizuku_unavailable">Shizuku：不可用</string>
+    <string name="btn_open_a11y">开启无障碍服务</string>
+    <string name="btn_shizuku_auth">授权 / 启动 Shizuku</string>
+    <string name="btn_app_details">打开应用详情（后台弹出界面）</string>
+    <string name="section_custom_params">自定义方案 / 流程参数</string>
+    <string name="switch_exit_settings">完成后退出设置</string>
+    <string name="switch_resume_music">完成后继续播放当前音乐</string>
+    <string name="hint_codec_row">编码器行标题</string>
+    <string name="hint_codec_option">要选择的编码器（仅自定义）</string>
+    <string name="hint_quality_row">播放质量行标题</string>
+    <string name="hint_quality_option">要选择的质量档（留空 = 跳过）</string>
+    <string name="hint_trigger_delay">触发延迟（毫秒，默认 2500）</string>
+    <string name="switch_screen_on">仅亮屏时执行</string>
+    <string name="btn_save_custom">保存（协议将切换为“自定义”）</string>
+    <string name="section_test_and_log">测试与日志</string>
+    <string name="btn_test_trigger">测试触发</string>
+    <string name="btn_diagnostics">诊断工具</string>
+
+    <!-- Tools screen toasts & logs -->
+    <string name="toast_shizuku_granted">Shizuku 已授权</string>
+    <string name="toast_shizuku_denied">Shizuku 授权被拒绝</string>
+    <string name="toast_ui_flow_enabled">UI 兜底已开启（仅 API 修复失败时才会执行）</string>
+    <string name="toast_ui_flow_disabled">UI 兜底已关闭</string>
+    <string name="toast_custom_saved">自定义方案已保存</string>
+    <string name="toast_shizuku_not_running">Shizuku 未运行：请先用无线调试启动，或在 Shizuku App 里点启动</string>
+    <string name="toast_shizuku_ready">Shizuku 已就绪</string>
+    <string name="toast_shizuku_request_failed">Shizuku 请求失败：%1$s</string>
+    <string name="toast_shizuku_not_installed">未安装 Shizuku，请先安装</string>
+    <string name="toast_shizuku_open_failed">无法打开 Shizuku：%1$s</string>
+    <string name="toast_enable_a11y_first">请先开启无障碍服务</string>
+    <string name="toast_a11y_not_running">无障碍服务实例未运行，请确认已在系统里启用</string>
+    <string name="toast_triggered_check_log">已触发，请看下方日志</string>
+    <string name="log_api_fix_prefix">API 修复日志: %1$s</string>
+    <string name="clip_label_app_log">音质助手日志</string>
+    <string name="crash_report_header">===== 上次崩溃 =====\n</string>
+
+    <!-- Diagnostics screen (A2dpTestActivity) -->
+    <string name="diag_title">诊断工具</string>
+    <string name="diag_subtitle">A2DP 隐藏 API / CDM / Shizuku 通道测试</string>
+    <string name="diag_section_target">目标设备</string>
+    <string name="diag_hint_bt_addr">蓝牙地址</string>
+    <string name="diag_btn_cdm_assoc">CDM 关联</string>
+    <string name="diag_btn_cdm_list">查关联</string>
+    <string name="diag_section_write_params">写入参数</string>
+    <string name="diag_hint_codec_type">codecType（13）</string>
+    <string name="diag_hint_specific1">specific1（900=7）</string>
+    <string name="diag_section_direct">直接通道（App 身份）</string>
+    <string name="diag_btn_direct_read">直接读编码器</string>
+    <string name="diag_btn_direct_write">直接写 900</string>
+    <string name="diag_section_shizuku">Shizuku 通道</string>
+    <string name="diag_btn_shizuku_auth">Shizuku 授权</string>
+    <string name="diag_btn_shizuku_read">Shizuku 读</string>
+    <string name="diag_btn_shizuku_write">Shizuku 写 900</string>
+    <string name="diag_btn_shizuku_oneshot">Shizuku 一键 900（读 → 写 → 等 3 秒 → 再读）</string>
+    <string name="diag_note">说明：先「CDM 关联」再试「直接写」；或先「Shizuku 授权」再试「Shizuku 写」。</string>
+    <string name="diag_section_log">日志</string>
+    <string name="diag_toast_invalid_addr">地址格式不对</string>
+    <string name="diag_status_getting_proxy">获取 A2DP 代理…</string>
+    <string name="diag_status_proxy_ready">A2DP 代理就绪</string>
+    <string name="diag_status_proxy_disconnected">A2DP 代理断开</string>
+    <string name="diag_log_shizuku_connected">Shizuku binder 已连接（uid=%1$d）</string>
+    <string name="diag_log_shizuku_init_err">Shizuku 初始化异常（不影响其它功能）: %1$s</string>
+    <string name="diag_log_exception">异常: %1$s</string>
+    <string name="diag_log_exception_tag">异常</string>
+    <string name="diag_err_no_mservice">找不到 mService 字段</string>
+    <string name="diag_log_mservice_iface">mService 接口: %1$s</string>
+    <string name="diag_log_shizuku_wrapped">Shizuku 包装完成，调用方身份 uid=%1$d</string>
+    <string name="diag_log_shizuku_not_running">Shizuku 未运行：请先用无线调试启动 Shizuku</string>
+    <string name="diag_log_shizuku_old">Shizuku 版本过旧</string>
+    <string name="diag_log_shizuku_requesting">请求 Shizuku 权限…</string>
+    <string name="diag_log_shizuku_perm_result">Shizuku 授权结果: %1$s</string>
+    <string name="diag_tag_direct_read">直接读</string>
+    <string name="diag_log_direct_read_ok">【直接读】调用成功</string>
+    <string name="diag_log_direct_write_ret">【直接写 900】返回: %1$s</string>
+    <string name="diag_tag_shizuku_read">Shizuku 读</string>
+    <string name="diag_log_shizuku_read_ok">【Shizuku 读】调用成功</string>
+    <string name="diag_log_shizuku_write_ret">【Shizuku 写 900】返回: %1$s</string>
+    <string name="diag_log_oneshot_before">【一键】写前状态：</string>
+    <string name="diag_tag_before_write">写前</string>
+    <string name="diag_tag_oneshot_before_err">【一键】写前读失败</string>
+    <string name="diag_log_oneshot_ret">【一键】setCodecConfigPreference 返回: %1$s</string>
+    <string name="diag_tag_oneshot_write_err">【一键】写失败</string>
+    <string name="diag_log_oneshot_after">【一键】写后状态：</string>
+    <string name="diag_tag_after_write">写后</string>
+    <string name="diag_tag_oneshot_after_err">【一键】写后读失败</string>
+    <string name="diag_log_a2dp_methods">BluetoothA2dp codec 方法: </string>
+    <string name="diag_log_iface_methods">%1$s 方法: </string>
+    <string name="diag_log_no_codec_status">%1$s: 无编码器状态（可能未连接）</string>
+    <string name="diag_log_selectable_prefix">  可选: </string>
+    <string name="diag_log_cdm_unsupported">设备不支持 CompanionDeviceManager</string>
+    <string name="diag_log_cdm_starting">发起 CDM 关联: %1$s</string>
+    <string name="diag_log_cdm_ok">CDM 关联成功: id=%1$d</string>
+    <string name="diag_status_cdm_ok">CDM 已关联，可试“直接写900”</string>
+    <string name="diag_log_cdm_fail">CDM 关联失败: %1$s</string>
+    <string name="diag_log_cdm_err">CDM 关联异常: %1$s</string>
+    <string name="diag_log_cdm_count">当前关联数: %1$d %2$s</string>
+    <string name="clip_label_a2dp_log">LHDC Probe A2DP 日志</string>
+
+    <!-- Codec Director Experiment screen -->
+    <string name="director_title">协议定向连接实验（不关协议，靠偏好 + 早期钩子）</string>
+    <string name="director_hint_mac">耳机 MAC</string>
+    <string name="director_hint_codec_type">codecType（本机 LHDC V3=13）</string>
+    <string name="director_hint_s1">specific1（900k=7）</string>
+    <string name="director_btn_1">① 填入当前已连接的耳机</string>
+    <string name="director_btn_1b">①b CDM 关联此耳机（HyperOS 调 API 的前置条件）</string>
+    <string name="director_btn_2">② 读当前编码器状态</string>
+    <string name="director_btn_3">③ 写 LHDC 偏好（窄：96k/24bit）</string>
+    <string name="director_btn_3b">③b 写 HyperOS 参数（prio=1000000, 48k/24, 900k）</string>
+    <string name="director_btn_4">④ 写 LHDC 偏好（宽：全采样率/位深掩码）</string>
+    <string name="director_btn_5">⑤ 开始连接监听（只观察：MIUI 何时选了 AAC）</string>
+    <string name="director_btn_6">⑥ 开始连接监听（ACL 瞬间写 LHDC 偏好）</string>
+    <string name="director_btn_7">⑦ 读可选编解码器开关</string>
+    <string name="director_btn_8">⑧ 停用可选编解码器（演示：LHDC 也会被关掉）</string>
+    <string name="director_btn_9">⑨ 恢复启用可选编解码器</string>
+    <string name="director_watch_idle">未在监听</string>
+    <string name="director_toast_invalid_mac">MAC 格式不对</string>
+    <string name="director_log_filled_dev">已填入连接中的耳机: %1$s</string>
+    <string name="director_log_no_connected_a2dp">当前没有已连接的 A2DP 耳机</string>
+    <string name="director_log_cdm_count">当前 CDM 关联数: %1$d</string>
+    <string name="director_log_cdm_start">发起 CDM 关联: %1$s（请在系统弹窗中确认）</string>
+    <string name="director_log_cdm_ok">CDM 关联成功: id=%1$d，现在可以重试 ②/③/④</string>
+    <string name="director_log_direct_ok">%1$s（直调成功）</string>
+    <string name="director_log_direct_fail_no_shizuku">%1$s 直调失败且 Shizuku 不可用: %2$s</string>
+    <string name="director_log_shizuku_ok">%1$s（经 Shizuku 成功）</string>
+    <string name="director_log_both_fail">%1$s 直调与 Shizuku 均失败 | 直调: %2$s | Shizuku: %3$s</string>
+    <string name="director_log_proxy_not_ready">A2DP 代理未就绪，已尝试绑定，请稍后重试</string>
+    <string name="director_op_read_status">读状态</string>
+    <string name="director_tag_status">状态</string>
+    <string name="director_op_write_pref">写偏好</string>
+    <string name="director_log_writing_pref">写入偏好: %1$s</string>
+    <string name="director_op_read_optional">读可选开关</string>
+    <string name="director_log_optional_val">可选编解码器开关 = %1$s（0=停用 1=启用 2=未知）</string>
+    <string name="director_log_disabling_optional">停用可选编解码器…（预期：只剩 SBC，LHDC/AAC/LDAC 全失效——这就是免 root 下\"关闭其他协议\"做不到定向的原因）</string>
+    <string name="director_log_enabling_optional">恢复启用可选编解码器…</string>
+    <string name="director_op_write_switch">写开关</string>
+    <string name="director_op_write_switch_legacy">写开关(旧方法)</string>
+    <string name="director_log_status_null">%1$s: null（未连接或无缓存）</string>
+    <string name="director_log_current_codec">: 当前 codecType=</string>
+    <string name="director_log_acl_connected">[+%1$dms] ACL 已连接</string>
+    <string name="director_log_acl_disconnected">[+%1$dms] ACL 已断开</string>
+    <string name="director_log_a2dp_connected">[+%1$dms] A2DP 已连接</string>
+    <string name="director_log_codec_broadcast">[+%1$dms] CODEC_CONFIG_CHANGED 广播</string>
+    <string name="director_tag_broadcast">广播</string>
+    <string name="director_log_parse_broadcast_err">解析广播状态失败: %1$s</string>
+    <string name="director_log_reg_receiver_err">注册广播失败: %1$s</string>
+    <string name="director_watch_acl">监听中（ACL 瞬间写偏好）——请断开并重连耳机</string>
+    <string name="director_watch_observe">监听中（只观察）——请断开并重连耳机</string>
+    <string name="director_mode_acl">ACL写偏好</string>
+    <string name="director_mode_observe">只观察</string>
+    <string name="director_log_watch_start">===== 开始监听 %1$s（%2$s）=====</string>
+    <string name="director_log_watch_tip">提示：断开状态下先按 ③/④ 写好偏好再重连，即可顺带验证\"预加载\"（A1）</string>
+    <string name="director_watch_done">监听结束</string>
+    <string name="director_log_watch_done">===== 监听结束（%1$ds）=====</string>
+    <string name="director_log_summary_acl_a2dp">小结: ACL→A2DP建立 %1$dms</string>
+    <string name="director_log_summary_changes">小结: 编码器轨迹 %1$d 次变化，首次: %2$s</string>
+    <string name="director_log_summary_no_change">小结: 监听期内编码器未发生变化</string>
+    <string name="director_log_codec_arrow">[+%1$dms] 编码器→%2$s rate=0x%3$s s1=0x%4$s</string>
+    <string name="clip_label_director_log">定向连接实验日志</string>
+
+    <!-- Core & Services status / logs -->
+    <string name="core_err_query">查询异常: %1$s</string>
+    <string name="core_err_bt_unavailable">蓝牙不可用</string>
+    <string name="core_err_bt_off">蓝牙未开启</string>
+    <string name="core_err_interrupted">查询中断</string>
+    <string name="core_err_a2dp_not_ready">A2DP 服务未就绪</string>
+    <string name="core_err_not_connected">耳机未连接</string>
+    <string name="core_codec_not_negotiated">未协商</string>
+    <string name="core_codec_restricted">读取受限（需 CDM 关联）</string>
+    <string name="core_bitrate_adaptive">自适应</string>
+    <string name="core_bitrate_adaptive_default">自适应（默认档）</string>
+    <string name="core_probe_need_shizuku">需 Shizuku 才能探测实际码率</string>
+    <string name="core_probe_log_unreadable">日志不可读</string>
+    <string name="core_probe_no_data">日志中暂无码率数据（播放中会更新）</string>
+    <string name="core_probe_approx">约 %1$s kbps（日志探测）</string>
+    <string name="core_probe_failed">探测失败</string>
+    <string name="core_no_records">暂无记录</string>
+    <string name="service_not_running">服务未运行</string>
+    <string name="service_connected">服务已连接</string>
+    <string name="core_log_init">DirectorCore 初始化 autoFix=%1$s</string>
+    <string name="core_log_proxy_ready">A2DP 代理就绪</string>
+    <string name="core_log_proxy_disconnected">A2DP 代理断开</string>
+    <string name="core_log_bt_on_rebind">蓝牙已开启，重绑 A2DP 代理</string>
+    <string name="core_log_guard_correct">看守窗口：编码器偏离目标，触发纠正</string>
+    <string name="core_log_reg_receiver_fail">注册广播失败: %1$s</string>
+    <string name="core_log_snapshot_fail">snapshot 读编码器失败: %1$s</string>
+    <string name="core_log_watch_auto_stop">watch 60s 自动结束</string>
+    <string name="core_log_precheck_fail">能力预检读取失败（继续尝试写入）: %1$s</string>
+    <string name="core_log_not_supported">目标 %1$s 不在耳机能力表（重查后仍缺），跳过修复</string>
+    <string name="core_log_readback_skip">读回失败（不校验）: %1$s</string>
+    <string name="core_log_apply_ok">apply 第%1$d笔达标: %2$s</string>
+    <string name="core_log_apply_retry">apply 第%1$d笔未达标（%2$s）: %3$s</string>
+    <string name="core_mismatch_bitrate">仅码率</string>
+    <string name="core_mismatch_codec">编码器</string>
+    <string name="core_log_assoc_no_shizuku">新耳机 %1$s 无 CDM 关联且 Shizuku 不可用（读取/唤醒将受限，修复写入不受影响；Shizuku 可用后将自动补关联）</string>
+    <string name="core_log_assoc_ok">新耳机已自动关联并登记监听: %1$s</string>
+    <string name="core_log_assoc_fail">自动关联失败(%1$s): %2$s</string>
+    <string name="core_log_assoc_err">ensureAssociation 异常: %1$s</string>
+    <string name="core_log_cdm_presence_ok">CDM 在场监听已登记: %1$s</string>
+    <string name="core_log_cdm_presence_fail">CDM 在场监听登记失败 %1$s: %2$s</string>
+    <string name="core_log_cdm_init_fail">CDM 初始化失败: %1$s</string>
+    <string name="core_log_autofix_dup">autoFix 已在进行，跳过重复触发</string>
+    <string name="core_log_fallback_ui">API 修复未达标，转 UI 兜底流程</string>
+
+    <!-- Accessibility service logs -->
+    <string name="a11y_log_target_a2dp">检测到目标耳机 A2DP 连接，API 修复（UI 兜底）</string>
+    <string name="a11y_log_target_acl">检测到目标耳机 ACL 连接</string>
+    <string name="a11y_log_connected">无障碍服务已连接</string>
+    <string name="a11y_log_api_armed">API 自动修复已武装（开关=%1$s）</string>
+    <string name="a11y_log_core_init_fail">DirectorCore 初始化失败，退回纯 UI 流程: %1$s</string>
+    <string name="a11y_log_receiver_exported">广播接收器已注册(exported)</string>
+    <string name="a11y_log_receiver_default">广播接收器已注册(默认)</string>
+    <string name="a11y_log_receiver_fail">广播接收器注册失败: %1$s</string>
+    <string name="a11y_log_flow_running">流程已在执行，跳过(%1$s)</string>
+    <string name="a11y_log_auto_disabled">自动切换开关未开启，跳过(%1$s)</string>
+    <string name="a11y_log_ui_fallback_disabled">无障碍 UI 兜底未开启，跳过(%1$s)</string>
+    <string name="a11y_log_shizuku_binding">Shizuku 未就绪，已请求绑定（%1$s）</string>
+    <string name="a11y_log_screen_off">屏幕未点亮，跳过(%1$s)</string>
+    <string name="a11y_log_flow_start">开始自动切换: %1$s</string>
+    <string name="a11y_step_open_search">打开设置并搜索</string>
+    <string name="a11y_step_select_codec">选择编码器 %1$s</string>
+    <string name="a11y_step_select_quality">选择播放质量 %1$s</string>
+    <string name="a11y_log_flow_partial">流程结束：部分步骤未完成（文字不匹配时可到高级设置里修改）</string>
+    <string name="a11y_log_flow_done">自动切换流程完成</string>
+    <string name="a11y_log_flow_err">流程异常: %1$s</string>
+    <string name="a11y_log_exit_settings">完成后退出设置</string>
+    <string name="a11y_log_resume_music">完成后继续播放当前音乐</string>
+    <string name="a11y_log_post_err">完成后收尾操作失败: %1$s</string>
+    <string name="a11y_log_step">步骤: %1$s</string>
+    <string name="a11y_log_step_fail">步骤失败(%1$s): %2$s</string>
+    <string name="a11y_log_no_shell">Shell 不可用，无法打开设置</string>
+    <string name="a11y_log_no_search_box">设置搜索框未出现，走开发者选项兜底</string>
+    <string name="a11y_log_no_search_result">LHDC 搜索结果未出现，走开发者选项兜底</string>
+    <string name="a11y_log_entered_via_search">已通过搜索进入音频设置区</string>
+    <string name="a11y_log_opened_dev_fallback">已打开开发者选项（兜底路径）</string>
+    <string name="a11y_log_codec_row_missing">找不到编码器行: %1$s</string>
+    <string name="a11y_log_codec_opt_missing">找不到编码器选项: %1$s</string>
+    <string name="a11y_log_selected">已选择 %1$s</string>
+    <string name="a11y_log_quality_row_missing">找不到播放质量行: %1$s</string>
+    <string name="a11y_log_quality_opt_missing">找不到播放质量选项: %1$s</string>
+    <string name="a11y_log_remembered_dev">已记忆设备 %1$s</string>
+
+    <!-- Headphone Codec & Capability Detector -->
+    <string name="btn_detect_codecs">检测耳机支持的编码器</string>
+    <string name="inspector_title">耳机编码器检测</string>
+    <string name="inspector_subtitle">检测耳机支持的编码器、采样率、位深及蓝牙音频能力</string>
+    <string name="btn_rescan">重新检测</string>
+    <string name="btn_copy_report">复制检测报告</string>
+    <string name="btn_grant_bt_perm">授予蓝牙权限</string>
+    <string name="inspector_scanning">正在检测已连接耳机的音频能力…</string>
+    <string name="inspector_section_device">已连接耳机</string>
+    <string name="inspector_section_active">当前活动音频流</string>
+    <string name="inspector_section_supported">耳机支持的编码器</string>
+    <string name="inspector_section_supported_hint">耳机与手机双方协商均支持的编码器列表</string>
+    <string name="inspector_section_phone_only">仅手机支持（当前耳机不支持）</string>
+    <string name="inspector_section_phone_only_hint">本机支持但当前连接耳机未声明支持的编码器</string>
+    <string name="inspector_label_mac">蓝牙地址：%1$s</string>
+    <string name="inspector_label_battery">电量：%1$d%%</string>
+    <string name="inspector_label_battery_unknown">电量：未上报</string>
+    <string name="inspector_label_transport">蓝牙模式：%1$s</string>
+    <string name="inspector_label_profiles">支持协议：%1$s</string>
+    <string name="inspector_label_optional_codecs">高清 / 可选编解码器：%1$s</string>
+    <string name="inspector_label_audio_out">音频输出设备：%1$s</string>
+    <string name="inspector_label_source">检测通道：%1$s</string>
+    <string name="inspector_source_direct">A2DP 直接读取</string>
+    <string name="inspector_source_shizuku">Shizuku A2DP 通道</string>
+    <string name="inspector_source_audiomanager">AudioManager（受限 — 授权 Shizuku 或 CDM 可读取完整编码器列表）</string>
+    <string name="inspector_transport_classic">经典蓝牙</string>
+    <string name="inspector_transport_le">低功耗蓝牙 (BLE)</string>
+    <string name="inspector_transport_dual">双模蓝牙 (Classic + BLE)</string>
+    <string name="inspector_transport_unknown">未知</string>
+    <string name="inspector_opt_supported_on">支持（已启用）</string>
+    <string name="inspector_opt_supported_off">支持（已停用）</string>
+    <string name="inspector_opt_unsupported">不支持</string>
+    <string name="inspector_opt_unknown">未知</string>
+    <string name="inspector_active_badge">当前使用</string>
+    <string name="inspector_tier_hires">高清音频</string>
+    <string name="inspector_tier_low_latency">自适应 / 低延迟</string>
+    <string name="inspector_tier_standard">标准音频</string>
+    <string name="inspector_detail_rates">支持采样率：%1$s</string>
+    <string name="inspector_detail_bits">支持位深：%1$s</string>
+    <string name="inspector_detail_channels">声道模式：%1$s</string>
+    <string name="inspector_detail_bitrate">码率模式：%1$s</string>
+    <string name="inspector_channel_mono">单声道</string>
+    <string name="inspector_channel_stereo">立体声</string>
+    <string name="inspector_btn_apply_codec">切换此编码器</string>
+    <string name="inspector_codec_applied">已切换为 %1$s 并更新配置</string>
+    <string name="inspector_codec_apply_failed">切换 %1$s 失败：%2$s</string>
+    <string name="inspector_no_selectable">未能读取详细编码器能力。请先连接 A2DP 耳机并确保 CDM 关联或 Shizuku 已就绪。</string>
+    <string name="inspector_all_phone_supported">当前耳机已支持本机声明的全部编码器。</string>
+    <string name="inspector_phone_only_unavailable">无法读取手机本地编码器列表。</string>
+    <string name="inspector_report_copied">检测报告已复制</string>
+    <string name="inspector_report_empty">暂无可复制的检测结果</string>
+    <string name="clip_label_capability_report">耳机编码器检测报告</string>
+    <string name="live_battery_format">电量：%1$d%%</string>
+    <string name="remembered_codecs_format">支持编码：%1$s</string>
+
+    <!-- Material 3 Expressive UI Redesign & Radar Scanner -->
+    <string name="settings_appearance_section">外观与设计</string>
+    <string name="settings_ui_style_title">Material 3 表现力界面</string>
+    <string name="settings_ui_style_subtitle">ArchiveTune 风格分组卡片、动态光晕卡片、弹簧动效与表现力排版</string>
+    <string name="ui_style_expressive">表现力</string>
+    <string name="ui_style_classic">经典</string>
+    <string name="toast_ui_style_expressive">已切换为 Material 3 表现力界面</string>
+    <string name="toast_ui_style_classic">已切换为经典界面</string>
+    <string name="hero_badge_live">实时音频</string>
+    <string name="hero_badge_standby">待机</string>
+    <string name="hero_badge_scanning">扫描中</string>
+    <string name="hero_codec_idle">未连接耳机</string>
+    <string name="hero_stat_rate">采样率</string>
+    <string name="hero_stat_depth">位深</string>
+    <string name="hero_stat_bitrate">码率</string>
+    <string name="hero_stat_battery">电量</string>
+    <string name="hero_supported_label">耳机支持的编码器</string>
+    <string name="radar_scanning_title">正在扫描音频编码器</string>
+    <string name="radar_scanning_subtitle">正在探测蓝牙 A2DP 通道、码率与硬件能力…</string>
+    <string name="radar_idle_hint">连接蓝牙耳机后点击「重新检测」即可启动雷达扫描</string>
+    <string name="radar_connected_badge">已锁定信号</string>
+    <string name="inspector_tile_battery">电量</string>
+    <string name="inspector_tile_transport">传输模式</string>
+    <string name="inspector_tile_hd_audio">高清音频</string>
+    <string name="inspector_tile_source">检测通道</string>
+    <string name="inspector_source_direct_short">A2DP 直读</string>
+    <string name="inspector_source_shizuku_short">Shizuku 通道</string>
+    <string name="inspector_source_am_short">AudioManager</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_open_settings">打开设置</string>
+    <string name="cd_open_radar">打开编码器雷达扫描</string>
+    <string name="cd_radar_view">蓝牙耳机编码器雷达扫描动画</string>
+    <string name="section_automation_group">自动化与引擎</string>
+    <string name="section_profile_group">编码器与音质方案</string>
+    <string name="section_devices_group">已保存的耳机</string>
+</resources>

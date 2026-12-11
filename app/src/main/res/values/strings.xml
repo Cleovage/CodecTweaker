@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity & Accessibility -->
+    <string name="app_name">Sound Assistant</string>
+    <string name="accessibility_desc">Automatically restores your selected Bluetooth audio codec and playback quality (default LHDC 900kbps) when your earbuds reconnect. Requires Shizuku.</string>
+
+    <!-- Common -->
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_copy_log">Copy Log</string>
+    <string name="btn_clear_log">Clear</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="state_enabled">Enabled</string>
+    <string name="state_disabled">Disabled</string>
+    <string name="state_running">Running</string>
+    <string name="state_not_running">Not running</string>
+    <string name="state_granted">Granted</string>
+    <string name="state_not_granted">Not granted</string>
+    <string name="toast_log_empty">Log is empty</string>
+    <string name="toast_log_copied">Log copied</string>
+    <string name="toast_bt_unsupported">Bluetooth is not supported on this device</string>
+    <string name="toast_bt_turn_on">Please turn on Bluetooth first</string>
+    <string name="toast_bt_perm_required">Bluetooth permission required. Please allow and try again.</string>
+
+    <!-- Main screen -->
+    <string name="main_subtitle">Automatically restore high-quality audio codec when earbuds connect</string>
+    <string name="section_my_earbuds">My Earbuds</string>
+    <string name="section_my_earbuds_hint">Tap a saved device to switch to its preset profile</string>
+    <string name="btn_scan_select">Scan &amp; Select</string>
+    <string name="btn_manual_entry">Manual Entry</string>
+    <string name="btn_remember_connected">Save Connected Device</string>
+    <string name="section_auto_switch">Auto-Switch Profile</string>
+    <string name="switch_auto_connect">Auto-switch on connect</string>
+    <string name="status_auto_fix_checking">Auto-fix status: Checking…</string>
+    <string name="status_auto_fix_format">Auto-fix: %1$s\n%2$s</string>
+    <string name="hint_codec">Codec</string>
+    <string name="hint_quality">Playback Quality</string>
+    <string name="quality_none_available">No playback quality options</string>
+    <string name="section_live_status">Live Status</string>
+    <string name="live_earbuds_checking">Earbuds: Checking…</string>
+    <string name="live_earbuds_format">Earbuds: %1$s (%2$s)</string>
+    <string name="live_codec_empty">Codec: —</string>
+    <string name="live_codec_format">Codec: %1$s</string>
+    <string name="live_bitrate_empty">Bitrate: —</string>
+    <string name="live_bitrate_format">Bitrate: %1$s</string>
+    <string name="live_selectable_empty">Supported: —</string>
+    <string name="live_selectable_format">Supported: %1$s</string>
+    <string name="btn_settings_and_tools">Settings &amp; Advanced</string>
+
+    <!-- Main screen toasts & dialogs -->
+    <string name="toast_auto_enabled">Auto-switch enabled</string>
+    <string name="toast_auto_disabled">Auto-switch disabled</string>
+    <string name="toast_codec_selected">Codec: %1$s</string>
+    <string name="unnamed_device">Unnamed Device</string>
+    <string name="active_preset_suffix"> (Active Preset)</string>
+    <string name="remembered_at_format">%1$s · Saved %2$s</string>
+    <string name="cd_remove_remembered">Remove saved device</string>
+    <string name="empty_remembered_devices">No saved devices yet: any earbuds will automatically appear here after connecting once.</string>
+    <string name="toast_switched_global_profile">Deselected; using global profile</string>
+    <string name="toast_switched_device_preset">Switched to this device\'s preset</string>
+    <string name="dialog_remove_title">Remove Saved Device</string>
+    <string name="dialog_remove_message">Remove %1$s from saved devices?</string>
+    <string name="toast_removed">Removed %1$s</string>
+    <string name="toast_no_devices_to_remember">No devices available to save</string>
+    <string name="dialog_paired_devices_fallback">Paired Devices (Connection state unavailable; please verify and select)</string>
+    <string name="dialog_connected_devices">Connected Bluetooth Devices</string>
+    <string name="toast_remembered">Saved: %1$s</string>
+    <string name="toast_bt_perm_granted">Bluetooth permission granted; you can scan again</string>
+    <string name="toast_bt_perm_denied">Bluetooth permission denied</string>
+    <string name="toast_no_bt_connect_perm">Missing Bluetooth Connect permission</string>
+    <string name="toast_no_bt_scan_perm">Missing Bluetooth Scan permission</string>
+    <string name="dialog_pick_earbuds_scanning">Select Earbuds (Scanning…)</string>
+    <string name="dialog_manual_entry_title">Add Device Manually</string>
+    <string name="dialog_manual_entry_message">Auto-fix applies to any device by default; manual entry simply saves it to the list.</string>
+    <string name="hint_manual_mac">Bluetooth address, e.g. FC:C3:3A:00:03:AC</string>
+    <string name="toast_invalid_mac_example">Invalid address format, e.g. FC:C3:3A:00:03:AC</string>
+    <string name="toast_device_unrecognized">Valid address format, but the system could not recognize this device</string>
+
+    <!-- Codec & Quality display labels -->
+    <string name="codec_system_default">Use System Selection (Default)</string>
+    <string name="codec_aptx">Qualcomm® aptX™ Audio</string>
+    <string name="codec_aptx_hd">Qualcomm® aptX™ HD Audio</string>
+    <string name="codec_aptx_adaptive">Qualcomm® aptX™ Adaptive Audio</string>
+    <string name="codec_aptx_tws">Qualcomm® aptX™ TWS+ Audio</string>
+    <string name="codec_optional_enable">Enable Optional Codecs</string>
+    <string name="codec_optional_disable">Disable Optional Codecs</string>
+    <string name="codec_custom">Custom (Manual Entry)</string>
+    <string name="quality_lhdc_256">Optimized for Low Latency (256kbps)</string>
+    <string name="quality_lhdc_400">Optimized for Connection Quality (400kbps)</string>
+    <string name="quality_lhdc_500">Balanced Audio &amp; Connection Quality (500/560kbps)</string>
+    <string name="quality_lhdc_900">Optimized for Audio Quality (900kbps)</string>
+    <string name="quality_adaptive">Best Effort (Adaptive Bit Rate)</string>
+    <string name="quality_ldac_990">Optimized for Audio Quality (990kbps/909kbps)</string>
+    <string name="quality_ldac_660">Balanced Audio &amp; Connection Quality (660kbps/606kbps)</string>
+    <string name="quality_ldac_330">Optimized for Connection Quality (330kbps/303kbps)</string>
+
+    <!-- System Settings matching strings (used by UI fallback in device locale) -->
+    <string name="sys_search_settings">Search settings</string>
+    <string name="sys_codec_row">Bluetooth Audio Codec</string>
+    <string name="sys_quality_row_format">Bluetooth Audio %1$s Codec: Playback Quality</string>
+    <string name="sys_lhdc_result_text">Bluetooth Audio LHDC Codec: Playback Quality</string>
+
+    <!-- Settings & Advanced screen -->
+    <string name="tools_title">Settings &amp; Advanced</string>
+    <string name="tools_subtitle">All options below are optional; daily auto-fix works without any switches here</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_subtitle">Switch app display language (auto-detected on first launch)</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+    <string name="toast_lang_switched">Language switched to English</string>
+    <string name="section_ui_fallback">Accessibility UI Fallback</string>
+    <string name="ui_fallback_desc">Off by default. Only enable if direct API fix fails; switches codecs by automatically tapping System Settings.</string>
+    <string name="switch_ui_flow">Enable Accessibility UI fallback</string>
+    <string name="status_a11y_checking">Accessibility Service: Checking…</string>
+    <string name="status_shizuku_checking">Shizuku: Checking…</string>
+    <string name="status_a11y_format">Accessibility Service: %1$s</string>
+    <string name="status_shizuku_format">Shizuku: %1$s, Permission: %2$s</string>
+    <string name="status_shizuku_unavailable">Shizuku: Unavailable</string>
+    <string name="btn_open_a11y">Enable Accessibility Service</string>
+    <string name="btn_shizuku_auth">Authorize / Start Shizuku</string>
+    <string name="btn_app_details">Open App Info (Background Pop-up)</string>
+    <string name="section_custom_params">Custom Profile / Flow Parameters</string>
+    <string name="switch_exit_settings">Exit Settings when done</string>
+    <string name="switch_resume_music">Resume music playback when done</string>
+    <string name="hint_codec_row">Codec row title</string>
+    <string name="hint_codec_option">Codec option to select (Custom only)</string>
+    <string name="hint_quality_row">Playback quality row title</string>
+    <string name="hint_quality_option">Quality option to select (blank = skip)</string>
+    <string name="hint_trigger_delay">Trigger delay (ms, default 2500)</string>
+    <string name="switch_screen_on">Only run when screen is on</string>
+    <string name="btn_save_custom">Save (switches codec to "Custom")</string>
+    <string name="section_test_and_log">Testing &amp; Logs</string>
+    <string name="btn_test_trigger">Test Trigger</string>
+    <string name="btn_diagnostics">Diagnostics</string>
+
+    <!-- Tools screen toasts & logs -->
+    <string name="toast_shizuku_granted">Shizuku authorized</string>
+    <string name="toast_shizuku_denied">Shizuku authorization denied</string>
+    <string name="toast_ui_flow_enabled">UI fallback enabled (only runs if API fix fails)</string>
+    <string name="toast_ui_flow_disabled">UI fallback disabled</string>
+    <string name="toast_custom_saved">Custom profile saved</string>
+    <string name="toast_shizuku_not_running">Shizuku is not running: start it via Wireless Debugging or in the Shizuku app</string>
+    <string name="toast_shizuku_ready">Shizuku is ready</string>
+    <string name="toast_shizuku_request_failed">Shizuku request failed: %1$s</string>
+    <string name="toast_shizuku_not_installed">Shizuku is not installed; please install it first</string>
+    <string name="toast_shizuku_open_failed">Unable to open Shizuku: %1$s</string>
+    <string name="toast_enable_a11y_first">Please enable Accessibility Service first</string>
+    <string name="toast_a11y_not_running">Accessibility service is not running; please confirm it is enabled in System Settings</string>
+    <string name="toast_triggered_check_log">Triggered; check log below</string>
+    <string name="log_api_fix_prefix">API fix log: %1$s</string>
+    <string name="clip_label_app_log">Sound Assistant Log</string>
+    <string name="crash_report_header">===== Last Crash =====\n</string>
+
+    <!-- Diagnostics screen (A2dpTestActivity) -->
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_subtitle">A2DP Hidden API / CDM / Shizuku Channel Test</string>
+    <string name="diag_section_target">Target Device</string>
+    <string name="diag_hint_bt_addr">Bluetooth Address</string>
+    <string name="diag_btn_cdm_assoc">CDM Associate</string>
+    <string name="diag_btn_cdm_list">List Assocs</string>
+    <string name="diag_section_write_params">Write Parameters</string>
+    <string name="diag_hint_codec_type">codecType (13)</string>
+    <string name="diag_hint_specific1">specific1 (900=7)</string>
+    <string name="diag_section_direct">Direct Channel (App Identity)</string>
+    <string name="diag_btn_direct_read">Direct Read Codec</string>
+    <string name="diag_btn_direct_write">Direct Write 900</string>
+    <string name="diag_section_shizuku">Shizuku Channel</string>
+    <string name="diag_btn_shizuku_auth">Shizuku Auth</string>
+    <string name="diag_btn_shizuku_read">Shizuku Read</string>
+    <string name="diag_btn_shizuku_write">Shizuku Write 900</string>
+    <string name="diag_btn_shizuku_oneshot">Shizuku One-Shot 900 (Read → Write → Wait 3s → Read)</string>
+    <string name="diag_note">Note: Try "CDM Associate" then "Direct Write", or "Shizuku Auth" then "Shizuku Write".</string>
+    <string name="diag_section_log">Log</string>
+    <string name="diag_toast_invalid_addr">Invalid address format</string>
+    <string name="diag_status_getting_proxy">Getting A2DP proxy…</string>
+    <string name="diag_status_proxy_ready">A2DP proxy ready</string>
+    <string name="diag_status_proxy_disconnected">A2DP proxy disconnected</string>
+    <string name="diag_log_shizuku_connected">Shizuku binder connected (uid=%1$d)</string>
+    <string name="diag_log_shizuku_init_err">Shizuku init exception (other features unaffected): %1$s</string>
+    <string name="diag_log_exception">Exception: %1$s</string>
+    <string name="diag_log_exception_tag">Exception</string>
+    <string name="diag_err_no_mservice">mService field not found</string>
+    <string name="diag_log_mservice_iface">mService interface: %1$s</string>
+    <string name="diag_log_shizuku_wrapped">Shizuku wrap complete, caller uid=%1$d</string>
+    <string name="diag_log_shizuku_not_running">Shizuku not running: please start Shizuku via Wireless Debugging</string>
+    <string name="diag_log_shizuku_old">Shizuku version is too old</string>
+    <string name="diag_log_shizuku_requesting">Requesting Shizuku permission…</string>
+    <string name="diag_log_shizuku_perm_result">Shizuku permission result: %1$s</string>
+    <string name="diag_tag_direct_read">Direct Read</string>
+    <string name="diag_log_direct_read_ok">[Direct Read] Success</string>
+    <string name="diag_log_direct_write_ret">[Direct Write 900] Returned: %1$s</string>
+    <string name="diag_tag_shizuku_read">Shizuku Read</string>
+    <string name="diag_log_shizuku_read_ok">[Shizuku Read] Success</string>
+    <string name="diag_log_shizuku_write_ret">[Shizuku Write 900] Returned: %1$s</string>
+    <string name="diag_log_oneshot_before">[One-Shot] Status before write:</string>
+    <string name="diag_tag_before_write">Before</string>
+    <string name="diag_tag_oneshot_before_err">[One-Shot] Read before write failed</string>
+    <string name="diag_log_oneshot_ret">[One-Shot] setCodecConfigPreference returned: %1$s</string>
+    <string name="diag_tag_oneshot_write_err">[One-Shot] Write failed</string>
+    <string name="diag_log_oneshot_after">[One-Shot] Status after write:</string>
+    <string name="diag_tag_after_write">After</string>
+    <string name="diag_tag_oneshot_after_err">[One-Shot] Read after write failed</string>
+    <string name="diag_log_a2dp_methods">BluetoothA2dp codec methods: </string>
+    <string name="diag_log_iface_methods">%1$s methods: </string>
+    <string name="diag_log_no_codec_status">%1$s: No codec status (may be disconnected)</string>
+    <string name="diag_log_selectable_prefix">  Selectable: </string>
+    <string name="diag_log_cdm_unsupported">Device does not support CompanionDeviceManager</string>
+    <string name="diag_log_cdm_starting">Starting CDM association: %1$s</string>
+    <string name="diag_log_cdm_ok">CDM associated: id=%1$d</string>
+    <string name="diag_status_cdm_ok">CDM associated; try "Direct Write 900"</string>
+    <string name="diag_log_cdm_fail">CDM association failed: %1$s</string>
+    <string name="diag_log_cdm_err">CDM association exception: %1$s</string>
+    <string name="diag_log_cdm_count">Current associations: %1$d %2$s</string>
+    <string name="clip_label_a2dp_log">LHDC Probe A2DP Log</string>
+
+    <!-- Codec Director Experiment screen -->
+    <string name="director_title">Codec Direction Experiment (Preference + Early Hook)</string>
+    <string name="director_hint_mac">Earbuds MAC</string>
+    <string name="director_hint_codec_type">codecType (LHDC V3=13)</string>
+    <string name="director_hint_s1">specific1 (900k=7)</string>
+    <string name="director_btn_1">① Fill Connected Earbuds</string>
+    <string name="director_btn_1b">①b CDM Associate (Required by HyperOS API)</string>
+    <string name="director_btn_2">② Read Current Codec Status</string>
+    <string name="director_btn_3">③ Write LHDC Pref (Narrow: 96k/24bit)</string>
+    <string name="director_btn_3b">③b Write HyperOS Params (prio=1000000, 48k/24, 900k)</string>
+    <string name="director_btn_4">④ Write LHDC Pref (Wide: All Rates/Bits Mask)</string>
+    <string name="director_btn_5">⑤ Start Watch (Observe Only: When MIUI Picks AAC)</string>
+    <string name="director_btn_6">⑥ Start Watch (Write LHDC Pref on ACL Connect)</string>
+    <string name="director_btn_7">⑦ Read Optional Codecs Switch</string>
+    <string name="director_btn_8">⑧ Disable Optional Codecs (Demo: Disables LHDC Too)</string>
+    <string name="director_btn_9">⑨ Re-enable Optional Codecs</string>
+    <string name="director_watch_idle">Not watching</string>
+    <string name="director_toast_invalid_mac">Invalid MAC format</string>
+    <string name="director_log_filled_dev">Filled connected earbuds: %1$s</string>
+    <string name="director_log_no_connected_a2dp">No connected A2DP earbuds found</string>
+    <string name="director_log_cdm_count">Current CDM associations: %1$d</string>
+    <string name="director_log_cdm_start">Starting CDM association: %1$s (confirm in system dialog)</string>
+    <string name="director_log_cdm_ok">CDM associated: id=%1$d; you can now retry ②/③/④</string>
+    <string name="director_log_direct_ok">%1$s (direct call succeeded)</string>
+    <string name="director_log_direct_fail_no_shizuku">%1$s direct call failed &amp; Shizuku unavailable: %2$s</string>
+    <string name="director_log_shizuku_ok">%1$s (succeeded via Shizuku)</string>
+    <string name="director_log_both_fail">%1$s direct &amp; Shizuku both failed | Direct: %2$s | Shizuku: %3$s</string>
+    <string name="director_log_proxy_not_ready">A2DP proxy not ready; binding attempted, please retry shortly</string>
+    <string name="director_op_read_status">Read status</string>
+    <string name="director_tag_status">Status</string>
+    <string name="director_op_write_pref">Write preference</string>
+    <string name="director_log_writing_pref">Writing preference: %1$s</string>
+    <string name="director_op_read_optional">Read optional switch</string>
+    <string name="director_log_optional_val">Optional codecs switch = %1$s (0=disabled 1=enabled 2=unknown)</string>
+    <string name="director_log_disabling_optional">Disabling optional codecs… (Expected: only SBC remains; LHDC/AAC/LDAC all disabled)</string>
+    <string name="director_log_enabling_optional">Re-enabling optional codecs…</string>
+    <string name="director_op_write_switch">Write switch</string>
+    <string name="director_op_write_switch_legacy">Write switch (legacy)</string>
+    <string name="director_log_status_null">%1$s: null (disconnected or uncached)</string>
+    <string name="director_log_current_codec">: current codecType=</string>
+    <string name="director_log_acl_connected">[+%1$dms] ACL connected</string>
+    <string name="director_log_acl_disconnected">[+%1$dms] ACL disconnected</string>
+    <string name="director_log_a2dp_connected">[+%1$dms] A2DP connected</string>
+    <string name="director_log_codec_broadcast">[+%1$dms] CODEC_CONFIG_CHANGED broadcast</string>
+    <string name="director_tag_broadcast">Broadcast</string>
+    <string name="director_log_parse_broadcast_err">Failed to parse broadcast status: %1$s</string>
+    <string name="director_log_reg_receiver_err">Failed to register receiver: %1$s</string>
+    <string name="director_watch_acl">Watching (Write pref on ACL) — disconnect &amp; reconnect earbuds</string>
+    <string name="director_watch_observe">Watching (Observe only) — disconnect &amp; reconnect earbuds</string>
+    <string name="director_mode_acl">ACL write pref</string>
+    <string name="director_mode_observe">Observe only</string>
+    <string name="director_log_watch_start">===== Started watching %1$s (%2$s) =====</string>
+    <string name="director_log_watch_tip">Tip: Press ③/④ while disconnected then reconnect to also test preloading (A1)</string>
+    <string name="director_watch_done">Watch finished</string>
+    <string name="director_log_watch_done">===== Watch finished (%1$ds) =====</string>
+    <string name="director_log_summary_acl_a2dp">Summary: ACL→A2DP setup %1$dms</string>
+    <string name="director_log_summary_changes">Summary: %1$d codec changes, first: %2$s</string>
+    <string name="director_log_summary_no_change">Summary: No codec changes during watch window</string>
+    <string name="director_log_codec_arrow">[+%1$dms] Codec→%2$s rate=0x%3$s s1=0x%4$s</string>
+    <string name="clip_label_director_log">Codec Direction Experiment Log</string>
+
+    <!-- Core & Services status / logs -->
+    <string name="core_err_query">Query error: %1$s</string>
+    <string name="core_err_bt_unavailable">Bluetooth unavailable</string>
+    <string name="core_err_bt_off">Bluetooth is off</string>
+    <string name="core_err_interrupted">Query interrupted</string>
+    <string name="core_err_a2dp_not_ready">A2DP service not ready</string>
+    <string name="core_err_not_connected">Earbuds not connected</string>
+    <string name="core_codec_not_negotiated">Not negotiated</string>
+    <string name="core_codec_restricted">Restricted (CDM association required)</string>
+    <string name="core_bitrate_adaptive">Adaptive</string>
+    <string name="core_bitrate_adaptive_default">Adaptive (default)</string>
+    <string name="core_probe_need_shizuku">Shizuku required to probe actual bitrate</string>
+    <string name="core_probe_log_unreadable">Log unreadable</string>
+    <string name="core_probe_no_data">No bitrate data in log yet (updates during playback)</string>
+    <string name="core_probe_approx">~%1$s kbps (from log)</string>
+    <string name="core_probe_failed">Probe failed</string>
+    <string name="core_no_records">No records yet</string>
+    <string name="service_not_running">Service not running</string>
+    <string name="service_connected">Service connected</string>
+    <string name="core_log_init">DirectorCore initialized autoFix=%1$s</string>
+    <string name="core_log_proxy_ready">A2DP proxy ready</string>
+    <string name="core_log_proxy_disconnected">A2DP proxy disconnected</string>
+    <string name="core_log_bt_on_rebind">Bluetooth turned on, rebinding A2DP proxy</string>
+    <string name="core_log_guard_correct">Guard window: codec drifted from target, triggering correction</string>
+    <string name="core_log_reg_receiver_fail">Failed to register receiver: %1$s</string>
+    <string name="core_log_snapshot_fail">Snapshot codec read failed: %1$s</string>
+    <string name="core_log_watch_auto_stop">Watch auto-stopped after 60s</string>
+    <string name="core_log_precheck_fail">Capability pre-check failed (continuing write): %1$s</string>
+    <string name="core_log_not_supported">Target %1$s not in earbuds capabilities (after retries), skipping fix</string>
+    <string name="core_log_readback_skip">Readback failed (skipping verify): %1$s</string>
+    <string name="core_log_apply_ok">Apply attempt #%1$d succeeded: %2$s</string>
+    <string name="core_log_apply_retry">Apply attempt #%1$d did not match (%2$s): %3$s</string>
+    <string name="core_mismatch_bitrate">bitrate only</string>
+    <string name="core_mismatch_codec">codec</string>
+    <string name="core_log_assoc_no_shizuku">New earbuds %1$s lack CDM association &amp; Shizuku unavailable (read/wake limited, fix writes unaffected; will auto-associate once Shizuku is ready)</string>
+    <string name="core_log_assoc_ok">Auto-associated new earbuds and registered presence observer: %1$s</string>
+    <string name="core_log_assoc_fail">Auto-association failed (%1$s): %2$s</string>
+    <string name="core_log_assoc_err">ensureAssociation exception: %1$s</string>
+    <string name="core_log_cdm_presence_ok">CDM presence observer registered: %1$s</string>
+    <string name="core_log_cdm_presence_fail">CDM presence observer registration failed %1$s: %2$s</string>
+    <string name="core_log_cdm_init_fail">CDM initialization failed: %1$s</string>
+    <string name="core_log_autofix_dup">autoFix already running, skipping duplicate trigger</string>
+    <string name="core_log_fallback_ui">API fix did not reach target, falling back to UI flow</string>
+
+    <!-- Accessibility service logs -->
+    <string name="a11y_log_target_a2dp">Target earbuds A2DP connected; running API fix (with UI fallback)</string>
+    <string name="a11y_log_target_acl">Target earbuds ACL connected</string>
+    <string name="a11y_log_connected">Accessibility service connected</string>
+    <string name="a11y_log_api_armed">API auto-fix armed (enabled=%1$s)</string>
+    <string name="a11y_log_core_init_fail">DirectorCore init failed, falling back to UI flow only: %1$s</string>
+    <string name="a11y_log_receiver_exported">Broadcast receiver registered (exported)</string>
+    <string name="a11y_log_receiver_default">Broadcast receiver registered (default)</string>
+    <string name="a11y_log_receiver_fail">Broadcast receiver registration failed: %1$s</string>
+    <string name="a11y_log_flow_running">Flow already running, skipping (%1$s)</string>
+    <string name="a11y_log_auto_disabled">Auto-switch is off, skipping (%1$s)</string>
+    <string name="a11y_log_ui_fallback_disabled">Accessibility UI fallback is off, skipping (%1$s)</string>
+    <string name="a11y_log_shizuku_binding">Shizuku not ready, requested bind (%1$s)</string>
+    <string name="a11y_log_screen_off">Screen is off, skipping (%1$s)</string>
+    <string name="a11y_log_flow_start">Starting auto-switch: %1$s</string>
+    <string name="a11y_step_open_search">Open Settings and search</string>
+    <string name="a11y_step_select_codec">Select codec %1$s</string>
+    <string name="a11y_step_select_quality">Select playback quality %1$s</string>
+    <string name="a11y_log_flow_partial">Flow finished: some steps incomplete (adjust text in Advanced settings if mismatched)</string>
+    <string name="a11y_log_flow_done">Auto-switch flow completed</string>
+    <string name="a11y_log_flow_err">Flow exception: %1$s</string>
+    <string name="a11y_log_exit_settings">Exiting Settings after completion</string>
+    <string name="a11y_log_resume_music">Resuming music playback after completion</string>
+    <string name="a11y_log_post_err">Post-completion action failed: %1$s</string>
+    <string name="a11y_log_step">Step: %1$s</string>
+    <string name="a11y_log_step_fail">Step failed (%1$s): %2$s</string>
+    <string name="a11y_log_no_shell">Shell unavailable, cannot open Settings</string>
+    <string name="a11y_log_no_search_box">Settings search bar not found, falling back to Developer Options</string>
+    <string name="a11y_log_no_search_result">LHDC search result not found, falling back to Developer Options</string>
+    <string name="a11y_log_entered_via_search">Entered audio settings via search</string>
+    <string name="a11y_log_opened_dev_fallback">Opened Developer Options (fallback path)</string>
+    <string name="a11y_log_codec_row_missing">Codec row not found: %1$s</string>
+    <string name="a11y_log_codec_opt_missing">Codec option not found: %1$s</string>
+    <string name="a11y_log_selected">Selected %1$s</string>
+    <string name="a11y_log_quality_row_missing">Playback quality row not found: %1$s</string>
+    <string name="a11y_log_quality_opt_missing">Playback quality option not found: %1$s</string>
+    <string name="a11y_log_remembered_dev">Saved device %1$s</string>
+
+    <!-- Headphone Codec & Capability Detector -->
+    <string name="btn_detect_codecs">Detect Headphone Codecs</string>
+    <string name="inspector_title">Headphone Codec Detector</string>
+    <string name="inspector_subtitle">Inspect supported codecs, sample rates, bit depths, and Bluetooth capabilities</string>
+    <string name="btn_rescan">Re-scan</string>
+    <string name="btn_copy_report">Copy Capability Report</string>
+    <string name="btn_grant_bt_perm">Grant Bluetooth Permission</string>
+    <string name="inspector_scanning">Scanning connected headphone capabilities…</string>
+    <string name="inspector_section_device">Connected Headphone</string>
+    <string name="inspector_section_active">Active Audio Stream</string>
+    <string name="inspector_section_supported">Supported by Headphones</string>
+    <string name="inspector_section_supported_hint">Codecs negotiated as supported by both your headphones and phone</string>
+    <string name="inspector_section_phone_only">Phone-Only (Not Supported by Headphones)</string>
+    <string name="inspector_section_phone_only_hint">Codecs available on this phone but not advertised by the connected headphones</string>
+    <string name="inspector_label_mac">MAC Address: %1$s</string>
+    <string name="inspector_label_battery">Battery: %1$d%%</string>
+    <string name="inspector_label_battery_unknown">Battery: Not reported</string>
+    <string name="inspector_label_transport">Transport: %1$s</string>
+    <string name="inspector_label_profiles">Profiles: %1$s</string>
+    <string name="inspector_label_optional_codecs">HD / Optional Codecs: %1$s</string>
+    <string name="inspector_label_audio_out">Audio Output: %1$s</string>
+    <string name="inspector_label_source">Detection Source: %1$s</string>
+    <string name="inspector_source_direct">Direct A2DP API</string>
+    <string name="inspector_source_shizuku">Shizuku A2DP API</string>
+    <string name="inspector_source_audiomanager">AudioManager (Limited — authorize Shizuku or CDM for full codec list)</string>
+    <string name="inspector_transport_classic">Bluetooth Classic</string>
+    <string name="inspector_transport_le">Bluetooth LE</string>
+    <string name="inspector_transport_dual">Dual Mode (Classic + LE)</string>
+    <string name="inspector_transport_unknown">Unknown</string>
+    <string name="inspector_opt_supported_on">Supported (Enabled)</string>
+    <string name="inspector_opt_supported_off">Supported (Disabled)</string>
+    <string name="inspector_opt_unsupported">Not supported</string>
+    <string name="inspector_opt_unknown">Unknown</string>
+    <string name="inspector_active_badge">ACTIVE</string>
+    <string name="inspector_tier_hires">Hi-Res</string>
+    <string name="inspector_tier_low_latency">Adaptive / Low Latency</string>
+    <string name="inspector_tier_standard">Standard</string>
+    <string name="inspector_detail_rates">Sample Rates: %1$s</string>
+    <string name="inspector_detail_bits">Bit Depth: %1$s</string>
+    <string name="inspector_detail_channels">Channels: %1$s</string>
+    <string name="inspector_detail_bitrate">Bitrate: %1$s</string>
+    <string name="inspector_channel_mono">Mono</string>
+    <string name="inspector_channel_stereo">Stereo</string>
+    <string name="inspector_btn_apply_codec">Use Codec</string>
+    <string name="inspector_codec_applied">Applied %1$s and updated profile</string>
+    <string name="inspector_codec_apply_failed">Could not apply %1$s: %2$s</string>
+    <string name="inspector_no_selectable">No detailed codec capabilities available. Connect A2DP headphones and ensure CDM or Shizuku is active.</string>
+    <string name="inspector_all_phone_supported">Your headphones support all codecs advertised by this phone.</string>
+    <string name="inspector_phone_only_unavailable">Phone codec list unavailable.</string>
+    <string name="inspector_report_copied">Capability report copied</string>
+    <string name="inspector_report_empty">Nothing to copy yet</string>
+    <string name="clip_label_capability_report">Headphone Codec Report</string>
+    <string name="live_battery_format">Battery: %1$d%%</string>
+    <string name="remembered_codecs_format">Supported: %1$s</string>
+
+    <!-- Material 3 Expressive UI Redesign & Radar Scanner -->
+    <string name="settings_appearance_section">Appearance &amp; Design</string>
+    <string name="settings_ui_style_title">Material 3 Expressive UI</string>
+    <string name="settings_ui_style_subtitle">ArchiveTune-inspired segmented cards, dynamic mesh hero, spring motion, and expressive typography</string>
+    <string name="ui_style_expressive">Expressive</string>
+    <string name="ui_style_classic">Classic</string>
+    <string name="toast_ui_style_expressive">Switched to Material 3 Expressive UI</string>
+    <string name="toast_ui_style_classic">Switched to Classic UI</string>
+    <string name="hero_badge_live">LIVE AUDIO</string>
+    <string name="hero_badge_standby">STANDBY</string>
+    <string name="hero_badge_scanning">SCANNING</string>
+    <string name="hero_codec_idle">No Headphones</string>
+    <string name="hero_stat_rate">Sample Rate</string>
+    <string name="hero_stat_depth">Bit Depth</string>
+    <string name="hero_stat_bitrate">Bitrate</string>
+    <string name="hero_stat_battery">Battery</string>
+    <string name="hero_supported_label">Supported on Headphones</string>
+    <string name="radar_scanning_title">Scanning Audio Codecs</string>
+    <string name="radar_scanning_subtitle">Probing Bluetooth A2DP, bitrates &amp; hardware capabilities…</string>
+    <string name="radar_idle_hint">Connect Bluetooth headphones and tap Re-scan to run a live radar probe</string>
+    <string name="radar_connected_badge">SIGNAL LOCKED</string>
+    <string name="inspector_tile_battery">Battery</string>
+    <string name="inspector_tile_transport">Transport</string>
+    <string name="inspector_tile_hd_audio">HD Audio</string>
+    <string name="inspector_tile_source">Source</string>
+    <string name="inspector_source_direct_short">Direct A2DP</string>
+    <string name="inspector_source_shizuku_short">Shizuku API</string>
+    <string name="inspector_source_am_short">AudioManager</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_open_radar">Open codec radar scanner</string>
+    <string name="cd_radar_view">Bluetooth headphone codec radar scanner</string>
+    <string name="section_automation_group">Automation &amp; Engine</string>
+    <string name="section_profile_group">Codec &amp; Quality Profile</string>
+    <string name="section_devices_group">Saved Headphones</string>
+</resources>
